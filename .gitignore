@@ -1,0 +1,20 @@
+# snapshot store (created inside any watched folder)
+.timewatch/
+
+# stress-test work folders and their logs
+timewatch-chaos/
+chaos-work/
+smoke/
+full/
+crash.log
+recorder.log
+
+# temp files and logs
+*.tmp
+*.log
+node_modules/
+
+# OS/editor
+Thumbs.db
+.DS_Store
+.vscode/
